@@ -19,10 +19,10 @@ overrides:
   smol-toml: ^1.9.1
   yaml: ^2.8.4
   brace-expansion@5: ^5.0.13
+  css-what: ^8.1.0
   fast-uri: ^3.1.9
   fast-xml-parser: ^5.12.1
   markdown-it: ^14.2.0
-  minimatch: 11.0.8
   nanoid@3: 3.3.18
   nanoid@5: 5.1.16
   picomatch: ^4.0.7
